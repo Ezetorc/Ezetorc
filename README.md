@@ -2,12 +2,12 @@
    <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
 </div>
 
-# 👨‍💻 Soy Ezequias Torczuk
+# 👨‍💻 I'm Ezequias Torczuk
 
-- ⌨️ Programador autodidacta. 
-- 💻 Interesado en el desarrollo web full-stack
-- 🇦🇷 Soy de Argentina
+- ⌨️ Self-taught developer. 
+- 💻 Interested in low-level programming.
+- 🇦🇷 From Argentina.
 
-Más información en mi página web https://ezetorc.vercel.app
+More info in my web page https://ezetorc.vercel.app
 
-<div><a href="mailto:ezetorc@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a></a></div>
+<div><a href="mailto:ezetorc@gmail.com"><img alt="Contact email" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a></a></div>
